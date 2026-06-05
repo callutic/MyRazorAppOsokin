@@ -1,0 +1,32 @@
+# Build output
+/bin/
+/obj/
+/out/
+/publish/
+
+# User files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Package Manager
+packages/
+*.nupkg
+
+# Environment
+.env
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+/logs/
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
